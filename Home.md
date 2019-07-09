@@ -52,6 +52,7 @@ public class User {
 
 ## DAO 接口类
 
+```java
 package dao;
 
 import norm.CrudDao;
@@ -61,7 +62,7 @@ import entity.User;
 public interface UserDao extends CrudDao<User,Integer>{
 
 }
-
+```
 
 
 CrudDao是Norm框架提供的增删改查接口，由于UserDao继承了CrudDao<User,Integer>，因此UserDao就具备了对User实体进行增删改查的功能（Integer是User实体的Id字段的类型）。
