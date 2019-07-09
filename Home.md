@@ -25,7 +25,7 @@ norm.setPassword("root");
 norm.setShowSql(true);
 ```
 
-### 创建实体类
+## 创建实体类
 
 
 ```java
@@ -48,6 +48,51 @@ public class User {
 }
 ```
 
- **实体类的@Id和无参数默认构造函数是必须有的，且实体类不可为final。否则会抛出BeanException。** 
+**实体类的@Id和无参数默认构造函数是必须有的，且实体类不可为final。否则会抛出BeanException。** 
 
+## DAO 接口类
+
+package dao;
+
+import norm.CrudDao;
+import entity.User;
+
+
+public interface UserDao extends CrudDao<User,Integer>{
+
+}
+
+
+
+CrudDao是Norm框架提供的增删改查接口，由于UserDao继承了CrudDao<User,Integer>，因此UserDao就具备了对User实体进行增删改查的功能（Integer是User实体的Id字段的类型）。
+
+ **不用写UserDao 接口的实现类，Norm框架会为你实现。** 
+
+## CRUD查询
+
+```java
+UserDao userDao = norm.createDao(UserDao.class);
+
+//find all 查询
+List<User> userList = userDao.findAll();
+System.out.println(userList);
+
+ //find all 分页查询，MySQL，查询第2页的内容，每页3条。
+norm.setPageSql(new MySQLPage());
+Page page = new Page(2,3);
+List<User> userListPaged = userDao.findAll(page);
+System.out.println(userListPaged);
+
+//find one查询
+User user = userDao.findOne(8);
+System.out.println(user);
+
+//insert
+User myUser = ...;
+userDao.save(myUser);
+
+//delete
+userDao.delete(user);
+userDao.deleteById(1);
+```
 
