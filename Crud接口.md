@@ -115,3 +115,9 @@ public interface CrudDao <T,ID>{
 
 }
 ```
+
+分页已经默认集成，Page page = new Page(1,10)就创建了一个分页
+
+查询时，使用
+
+findAll(page)或者findAll(o,page) 就能查询
