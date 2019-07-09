@@ -7,3 +7,8 @@ Norm的设计参考了Hibernate、Spring Data Jpa、Sqlla、DbUtils等数据库�
 (Norm = N - ORM = Norm alize) 
 
  **Norm 1.x版本（最新1.7.2）是作者自用的一个项目，已成功推广到公司项目使用；Norm 2.0版本对代码结构和质量、功能进行了全面重构，更加轻量级，逻辑更加清晰** 
+
+## 依赖
+
+目前 Norm 2.0 未发布到Maven仓库中，您可以自行编译或以源码方式引入
+
