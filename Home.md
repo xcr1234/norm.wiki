@@ -1,5 +1,15 @@
 # Norm
 
+2.0稳定版本，maven坐标：
+
+```xml
+<dependency>
+    <groupId>io.github.xcr1234</groupId>
+    <artifactId>norm</artifactId>
+    <version>2.1</version>
+</dependency>
+```
+
 Norm是一套微型的JAVA数据库ORM库，提供了简单高效的 API，仅需一个600KB左右的JAR包。 让开发者不需要关心数据库操作的具体细节，只需专注SQL和业务逻辑。同时，也提供了对于事务、缓存是处理，支持在Spring环境中运行！
 
 Norm的设计参考了Hibernate、Spring Data Jpa、Sqlla、DbUtils等数据库框架，它吸收了这些框架的优点，同时解决了一些开发过程中遇到的问题。它提供了简单的API，让开发者不需要关心数据库操作的具体细节，只需专注SQL和业务逻辑。同时简单的事务模型让开发过程增益很多。.
