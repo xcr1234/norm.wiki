@@ -1,3 +1,5 @@
+spring boot正在编写norm-starter，自动配置 以后就不用下面这些了。。
+
 完整例子:[springboot-norm](https://github.com/xcr1234/springboot-norm)
 
 ```java
